@@ -1,0 +1,11 @@
+*.pkl
+*.pem
+.env
+.aws/
+venv/
+.venv/
+__pycache__/
+*.pyc
+user-data.sh
+ss/
+venv-py313/
